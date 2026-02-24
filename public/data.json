@@ -1,25 +1,101 @@
 [
     {
     "id": 1,
-    "name": "anillos",
-    "price": 10,
+    "name": "anillos acero inoxidable",
+    "price": 8,
     "img": "https://i.pinimg.com/736x/21/9f/8f/219f8f0dc6dd1e8d5cfa9ede2661d71c.jpg",
-    "quanty": 1
+    "quanty": 1,
+    "category" : "anillos"
     },
     {
     "id": 2,
-    "name": "aretes",
+    "name": "anillos plateados",
     "price": 10,
+    "img": "https://i.pinimg.com/736x/16/22/85/16228594a99d56b959461f86873a0822.jpg",
+    "quanty": 1,
+    "category" : "anillos"
+    },
+
+    {
+    "id": 3,
+    "name": "aretes dorados",
+    "price": 30,
     "img": "https://i.pinimg.com/736x/0b/88/05/0b880594d653812cd7d4a276f44e51a1.jpg",
-    "quanty": 1
+    "quanty": 1,
+    "category":"aretes"
 
     },
     {
-        "id": 3,
-    "name": "collares",
-    "price": 10,
+        "id": 4,
+    "name": "collares gargantillas varios",
+    "price": 50,
     "img": "https://i.pinimg.com/736x/7e/a3/3d/7ea33d6d3342933321d8f5ffe93d5419.jpg",
-    "quanty": 1
-
+    "quanty": 1,
+    "category":"collares"
+    },
+    {
+    "id": 5,
+    "name": "anillos vintage",
+    "price": 30,
+    "img": "https://i.pinimg.com/1200x/6c/7d/ca/6c7dcaf8406256af95a3e1383ecd593c.jpg",
+    "quanty": 1,
+    "category" : "anillos"
+    },
+    {
+    "id": 6,
+    "name": "aretes marmol azul",
+    "price": 15,
+    "img": "https://i.pinimg.com/1200x/95/45/87/954587771b9aea8b7b51d724a98253bd.jpg",
+    "quanty": 1,
+    "category" : "aretes"
+    },
+    {
+    "id": 7,
+    "name": "anillos con mostacillas",
+    "price": 50,
+    "img": "https://i.pinimg.com/1200x/0a/e3/4e/0ae34e14b28b2e7caced7689808a1041.jpg",
+    "quanty": 1,
+    "category" : "anillos"
+    },
+    {
+    "id": 8,
+    "name": "aretes florales",
+    "price": 30,
+    "img": "https://i.pinimg.com/736x/7e/87/26/7e87268f6c90bbcfb2a2a5106e4662cc.jpg",
+    "quanty": 1,
+    "category" : "aretes"
+    },
+    {
+    "id": 9,
+    "name": "collares tematicos",
+    "price": 30,
+    "img": "https://i.pinimg.com/736x/3c/49/09/3c49099ae8c4e93eb85d68f623478c17.jpg",
+    "quanty": 1,
+    "category" : "collares"
+    },
+    {
+    "id": 10,
+    "name": "aretes de perlas",
+    "price": 30,
+    "img": "https://i.pinimg.com/474x/a9/7b/c5/a97bc5daa699cc691b95f50a789738a3.jpg",
+    "quanty": 1,
+    "category" : "aretes"
+    },
+    {
+    "id": 11,
+    "name": "collares de esmeraldas",
+    "price": 2000,
+    "img": "https://i.pinimg.com/736x/ec/4f/e2/ec4fe21959ebd9cc2dced19011127271.jpg",
+    "quanty": 1,
+    "category" : "collares"
+    },
+    {
+    "id": 12,
+    "name": "collares de flores",
+    "price": 300,
+    "img": "https://i.pinimg.com/736x/69/a7/3b/69a73b23d0d063efdf060c8452fbbae4.jpg",
+    "quanty": 1,
+    "category" : "collares"
     }
+
 ]

@@ -1,14 +1,15 @@
-import Home from "./Components/Home/Home"
+import { Outlet, Route } from "react-router-dom";
+import NavBar from "./Components/Navbar/NavBar";
+import ProductDetailPage from "./pages/ProductDetailPage";
 
-function App() {
-
+export default function App() {
   return (
     <>
-      <Home/>
+      <NavBar />
+      <main className="app-main">
+        <Outlet />
+      </main>
     </>
-  )
+  );
+  
 }
-
-export default App
-
-

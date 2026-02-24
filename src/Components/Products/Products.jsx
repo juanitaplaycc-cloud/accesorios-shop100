@@ -1,32 +1,22 @@
-import { useContext, useState, useEffect } from "react"
-import { Context } from "../../Context/Context"
-import "./Products.css"
+import { useEffect, useState } from "react";
+import { getProducts } from "../../services/productsService";
+import ProductsList from "./ProductsList";
 
-const Products = () => {
-    const [products, setProducts ] = useState ([])
-    const {buyProducts} = useContext(Context)
+export default function Products() {
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
-    useEffect(() => {
-        fetch("data.json")
-        .then((response) => response.json())
-        .then((data) => setProducts(data))
-    }, [])
+  useEffect(() => {
+    setLoading(true);
+    getProducts()
+      .then((data) => setProducts(data))
+      .catch((err) => setError(err.message))
+      .finally(() => setLoading(false));
+  }, []);
 
+  if (loading) return <>Cargando productos...</>;
+  if (error) return <>Error: {error}</>;
 
-    return products.map((product) => {
-
-        return (
-    <div className="card" key={product.id}>
-        <img src= {product.img} alt="img-product-card"/>
-        <h3> {product.name} </h3>
-        <h4>{product.price}</h4>
-        <button onClick={() => buyProducts(product)}>buy</button>
-
-            </div>
-  )
-    })
-  
+  return <ProductsList products={products} />;
 }
-
-
-export default Products

@@ -1,19 +1,31 @@
-import { Link } from "react-router-dom"
-import "./NavBar.css"
+import { Link } from "react-router-dom";
+import { useContext } from "react";
+import { Context } from "../../Context/Context.jsx";
+import "./NavBar2.css";
 
-const NavBar = () => {
+export default function NavBar() {
+  const { cart } = useContext(Context);
+
+  const count = cart?.reduce((acc, item) => acc + (item.quanty || 0), 0) || 0;
+
   return (
-    <div className="nav-container">
-        <nav className="navbar">
-          <Link to="/">
-           <h1 className="navbar-logo">shop.</h1>
-          </Link>
-          <Link to="/cart" >
-            <h2 className="navbar-cart">🛒</h2>
-            </Link>
-        </nav>
-        </div>
-  )
-}
+    <header className="navbar">
+      <div className="navbar__inner">
+        <Link className="navbar__brand" to="/">
+          SHOP
+        </Link>
 
-export default Navbar
+        <nav className="navbar__links">
+          <Link className="navbar__link" to="/products">Accesorios</Link>
+          <Link className="navbar__link" to="/category/anillos">Anillos</Link>
+          <Link className="navbar__link" to="/category/aretes">Aretes</Link>
+          <Link className="navbar__link" to="/category/aretes">Collares</Link>
+
+          <Link className="navbar__cart" to="/cart">
+            Carrito <span className="navbar__badge">{count}</span>
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}

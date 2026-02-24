@@ -1,18 +1,16 @@
-import Banner from "../Banner/Banner"
-import NavBar from "../Navbar/NavBar.jsx"
-import Products from "../Products/Products"
+import Banner from "../Banner/Banner";
+import Products from "../Products/Products";
 
 
 const Home = () => {
     return (
         <>
-        <NavBar/>
-        <Banner/>
+        <Banner />
         <div className="product-card-container">
-        <Products/>  
+        <Products />  
         </div>   
         </>
-    )
+    );
+};
 
-}
-export default Home
+export default Home;
